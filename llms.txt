@@ -1,0 +1,19 @@
+# python-player-report-email
+
+> Typed Python service that creates player activity PDFs and emails their report summary.
+
+## What this repository proves
+
+User outcome: A compact typed workflow for deciding when a generated player report should be emailed.
+Use case: gaming-report-email
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `client.send_email`
+
+Infrai capabilities used: email.send
+Runnable entry points: see README.md
+Verification sources: `tests/test_report_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
